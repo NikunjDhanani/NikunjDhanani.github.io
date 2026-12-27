@@ -198,12 +198,12 @@
     },
     {
       "name": "Moving Object Detection",
-      "text": "Built a web app that detects and tracks moving objects in uploaded videos, grouping
-              moving parts such as a character's hands and face into one object (Python, OpenCV, FastAPI, React).",
+      "text": "Built a web app that detects and tracks moving objects in uploaded videos, grouping moving parts such as a character's hands and face into one object (Python, OpenCV, FastAPI, React).",
       "tags": [
         "Python",
-        "PyTorch",
-        "FastAPI"
+        "OpenCV",
+        "FastAPI",
+        "React"
       ]
     }
   ],
