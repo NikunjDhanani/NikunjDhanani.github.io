@@ -1,0 +1,279 @@
+{
+  "apps": [
+    {
+      "name": "Support Desk",
+      "text": "A ticket management app handling 10,000 sample tickets, with fast search, filters, bulk updates, undo and keyboard shortcuts.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "List virtualisation",
+        "State management",
+        "Keyboard accessibility"
+      ],
+      "image": "/images/support-desk.jpg",
+      "width": 1280,
+      "height": 800,
+      "alt": "Support Desk app showing a ticket list and ticket details",
+      "demo": "/demos/support-desk"
+    },
+    {
+      "name": "DocAnswer",
+      "text": "A document search tool that ranks passages and quotes the best matching sentence, showing its source.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Retrieval search",
+        "BM25 ranking"
+      ],
+      "image": "/images/docanswer.jpg",
+      "width": 1280,
+      "height": 800,
+      "alt": "DocAnswer app showing a question, the matching sentence and source passages",
+      "demo": "/demos/docanswer"
+    }
+  ],
+  "sites": [
+    {
+      "name": "Clear Blue Skies",
+      "text": "A property sales website for an estate agency in Tenerife and Fuerteventura, with property search, language options and enquiry forms.",
+      "tags": [
+        "WordPress",
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "Bootstrap"
+      ],
+      "image": "/images/clear-blue-skies.jpg",
+      "width": 800,
+      "height": 500,
+      "alt": "Clear Blue Skies website screenshot",
+      "live": "https://www.clearbluetenerife.com/"
+    },
+    {
+      "name": "Sage Dental Engineering",
+      "text": "A website for a dental equipment repair company, with service pages, pricing and call-out booking.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive design",
+        "SEO"
+      ],
+      "image": "/images/sage-dental-engineering.jpg",
+      "width": 800,
+      "height": 500,
+      "alt": "Sage Dental Engineering website screenshot",
+      "live": "https://www.sagedentalengineer.co.uk/"
+    },
+    {
+      "name": "Zelios Real Estate",
+      "text": "A property website presenting apartments, with unit details, interior galleries and amenities.",
+      "tags": [
+        "WordPress",
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "image": "/images/zelios-real-estate.jpg",
+      "width": 800,
+      "height": 500,
+      "alt": "Zelios Real Estate website screenshot"
+    },
+    {
+      "name": "Connect Futures",
+      "text": "A charity website for young people, sharing their stories, alumni activity and a way to donate.",
+      "tags": [
+        "JavaScript",
+        "Bootstrap",
+        "Sass",
+        "jQuery",
+        "jQuery UI",
+        "HTML",
+        "CSS"
+      ],
+      "image": "/images/connect-futures.jpg",
+      "width": 800,
+      "height": 500,
+      "alt": "Connect Futures website screenshot"
+    },
+    {
+      "name": "Desire Connect Everyday",
+      "text": "A mobile recharge website with operator plans, a quick recharge form and SIM card delivery.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "jQuery UI"
+      ],
+      "image": "/images/desire-connect-everyday.jpg",
+      "width": 800,
+      "height": 500,
+      "alt": "Desire Connect Everyday website screenshot"
+    }
+  ],
+  "jobs": [
+    {
+      "period": "May 2025 to present",
+      "role": "Senior Frontend Engineer (contract)",
+      "company": "Everything Globle, Luton, UK",
+      "points": [
+        "Lead the technical design of web applications built with React, Next.js and Svelte, making pages load over 30% faster and cutting bundle size by 30 to 40%, with 90+ Lighthouse scores",
+        "Built AI features with the OpenAI API that respond in under 1 second, saving about 30% of manual work and raising user engagement by about 20%",
+        "Introduced automated testing with Jest, React Testing Library and Cypress, taking coverage above 90% and reducing live bugs by about 40%",
+        "Connected the front end to REST and GraphQL APIs, making data load about 50% faster",
+        "Turned Figma designs into reusable, accessible (WCAG) components"
+      ],
+      "tags": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Svelte",
+        "OpenAI API",
+        "GraphQL",
+        "Jest",
+        "Cypress"
+      ]
+    },
+    {
+      "period": "July 2023 to March 2025",
+      "role": "Frontend Developer",
+      "company": "iSiteTV, Colchester, UK",
+      "points": [
+        "Scaled a server-side rendered Next.js platform to handle busy periods, making pages load 30% faster and reducing bounce rate by 25%",
+        "Led the move of key features to Svelte, making the code 35% smaller and pages faster to load",
+        "Built AI features with OpenAI and Azure Video Indexer, reducing manual work by over 30%",
+        "Raised test coverage to about 95% and cut release time by about 30% using Docker and GitHub Actions",
+        "Worked with backend teams on .NET APIs"
+      ],
+      "tags": [
+        "Next.js",
+        "Svelte",
+        "OpenAI",
+        "Azure",
+        "Docker",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "period": "January 2019 to December 2021",
+      "role": "Frontend Developer",
+      "company": "Adsum Originator, Surat, India",
+      "points": [
+        "Delivered over 50 landing pages and web applications for clients using React and TypeScript, raising engagement by 30 to 35% and reducing bounce rate by about 25%",
+        "Upgraded older websites to meet accessibility (WCAG) and SEO standards, leading to significant growth in organic search traffic",
+        "Used Redux for state management, reducing bugs by about 20%"
+      ],
+      "tags": [
+        "React",
+        "TypeScript",
+        "Redux",
+        "WCAG",
+        "SEO"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI-Powered Productivity Dashboard",
+      "text": "Built a task and expense tracker that uses AI to forecast workload and budgets, with secure role-based logins and live charts.",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "OpenAI API",
+        "Firebase"
+      ]
+    },
+    {
+      "name": "FinTech Trading Dashboard",
+      "text": "Built a live dashboard of stock and cryptocurrency prices, with chat and Google and LinkedIn sign-in.",
+      "tags": [
+        "React",
+        "Redux",
+        "WebSockets"
+      ]
+    },
+    {
+      "name": "Moving Object Detection",
+      "text": "Trained an AI model to detect moving objects in images with about 92% accuracy on over 10,000 labelled images, and made it available through an API.",
+      "tags": [
+        "Python",
+        "PyTorch",
+        "FastAPI"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "text": "React, Next.js, TypeScript, JavaScript, Redux, Svelte, HTML5, CSS3, Sass, Tailwind CSS"
+    },
+    {
+      "name": "Architecture",
+      "text": "Reusable components, server-side rendering, web performance, WCAG accessibility"
+    },
+    {
+      "name": "APIs and backend",
+      "text": "REST, GraphQL, WebSockets, Node.js, C# / .NET, FastAPI, MySQL, Azure Cosmos DB"
+    },
+    {
+      "name": "AI",
+      "text": "OpenAI API, Azure Video Indexer, PyTorch, computer vision"
+    },
+    {
+      "name": "Testing",
+      "text": "Jest, React Testing Library, Cypress, TDD"
+    },
+    {
+      "name": "DevOps and tools",
+      "text": "Docker, GitHub Actions, AWS, Azure, Vercel, Netlify, Git, Jira, Figma"
+    }
+  ],
+  "degrees": [
+    {
+      "name": "MSc Artificial Intelligence",
+      "detail": "University of Essex, Colchester, UK · January 2022 to January 2023"
+    },
+    {
+      "name": "BE Computer Engineering",
+      "detail": "Gujarat Technological University, India · August 2017 to July 2021"
+    }
+  ],
+  "certifications": [
+    "Google Ads Display Certification",
+    "Complete Bootstrap Master",
+    "Web Using WordPress",
+    "freeCodeCamp: Front End Development Libraries, JavaScript Algorithms and Data Structures, Responsive Web Design",
+    "HackerRank: CSS"
+  ],
+  "achievements": [
+    "Second place, Ignite Hackathon, Pacific University, India (February 2018), with a web app helping women travel safely, especially at night",
+    "Top Performer award, Adsum, 2020"
+  ],
+  "about": [
+    "I am a Senior Frontend Engineer with 5+ years of experience in React, Next.js and TypeScript. I lead technical design, build reusable component architecture and take features from Figma to production.",
+    "I deliver results you can measure: pages that load over 30% faster, up to 40% less code to download and automated test coverage above 90%.",
+    "With an MSc in Artificial Intelligence, I also build AI features with the OpenAI API that cut manual work. I am ready for permanent, contract and freelance work."
+  ],
+  "stats": [
+    {
+      "value": "5+ years",
+      "label": "building websites and web applications"
+    },
+    {
+      "value": "30%+",
+      "label": "faster page loading"
+    },
+    {
+      "value": "90%+",
+      "label": "automated test coverage"
+    },
+    {
+      "value": "MSc",
+      "label": "Artificial Intelligence, University of Essex"
+    }
+  ]
+}
