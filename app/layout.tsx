@@ -7,7 +7,7 @@ import './globals.css'
 const description = 'Senior frontend engineer in React, Next.js and TypeScript. Available for roles and freelance projects.'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://nik-portfolio-website.vercel.app'),
+  metadataBase: new URL('https://nikunj-dhanani.vercel.app'),
   title: 'Nikunj Dhanani | Senior Frontend Engineer',
   description,
   openGraph: { title: 'Nikunj Dhanani | Senior Frontend Engineer', description, type: 'website' },
