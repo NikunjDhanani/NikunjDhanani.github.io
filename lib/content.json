@@ -198,7 +198,8 @@
     },
     {
       "name": "Moving Object Detection",
-      "text": "Trained an AI model to detect moving objects in images with about 92% accuracy on over 10,000 labelled images, and made it available through an API.",
+      "text": "Built a web app that detects and tracks moving objects in uploaded videos, grouping
+              moving parts such as a character's hands and face into one object (Python, OpenCV, FastAPI, React).",
       "tags": [
         "Python",
         "PyTorch",
